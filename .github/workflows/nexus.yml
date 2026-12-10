@@ -15,7 +15,7 @@ permissions:
   contents: read
 
 env:
-  # The API ids from the Files tab of https://www.nexusmods.com/endlesslegend2/mods/9 (tick "Advanced").
+  # The API ids from the Files tab of the mod's page (tick "Advanced").
   NEXUS_FILE_ID: "8084802"
   NEXUS_MOD_ID: "37155762077705"
 
